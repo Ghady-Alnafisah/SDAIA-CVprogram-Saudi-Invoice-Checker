@@ -8,7 +8,7 @@ A computer vision pipeline that takes an invoice image, detects its key fields, 
 
 ## Problem Description
 
-Checking invoices by hand is slow and error-prone. A reviewer has to confirm that the VAT number is present and well formed, that the amounts add up, and that the QR code matches the printed values. This project is a prototype that automates those first checks. It is not an official ZATCA compliance tool.
+Checking invoices by hand is slow and error-prone. A reviewer has to confirm that the VAT number is present and well formed, that the amounts add up, and that the QR code matches the printed values. 
 
 ## Dataset & Model Used
 
