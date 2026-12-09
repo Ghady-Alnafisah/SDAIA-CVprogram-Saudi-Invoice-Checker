@@ -114,4 +114,4 @@ course at [SDAIA Academy](https://github.com/SDAIAAcademy).
 - **Program:**  Computer Vision Systems Development course - SDAIA Academy
 - **Dataset:** [Bayanat Labs](https://huggingface.co/datasets/Bayanat-Labs/saudi-einvoice-synth) (CC BY 4.0)
 
-This project was built du
+
